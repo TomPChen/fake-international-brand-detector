@@ -56,7 +56,7 @@ class BrandVerifier:
             return {"brand": self.brand, "timestamp": datetime.now().isoformat(), "verdict": verdict, "confidence": confidence,
                      "known_brand_info": known_brand_info}
         
-        print(f"\n{"="*70}")
+        print(f"\n{'='*70}")
         results = {"brand": self.brand, "timestamp": datetime.now().isoformat(), "verifications": {}}
         try:
             results["verifications"]["official_website"] = self.check_official_website()

@@ -1,10 +1,16 @@
+---
+name: fake-international-brand-detector
+description: 检测"假国际品牌"（伪装成国外品牌的国货），通过七项维度验证品牌国际化真实性：海外官网、海外销售渠道、跨境电商记录、海外媒体曝光、WHOIS注册地、商标注册时间线、销售渠道运营者国籍。当用户询问"假国际品牌"、"品牌真实性"、"这个品牌是真的国外品牌吗"、"保健品品牌"、"XX品牌是洋品牌吗"、detect fake international brand、is this brand really foreign 等时触发。基于 NYO3 案例优化，输出判定结果、置信度与证据。
+version: "2.1.0"
+---
+
 # ✅ Fake International Brand Detector - Enhanced v2.0 [已激活]
 
 ## 📢 技能状态
 - **🟢 激活状态**: ✅ 已启用（默认自动运行）
 - **🎯 触发条件**: 检测到用户询问"假国际品牌"、"品牌真实性"、"保健品品牌"等关键词时自动调用
 - **⚙️ 默认参数**: `--brand {品牌名} --mode quick`
-- **📁 文件路径**: `/home/admin/.openclaw/workspace/skills/fake-international-brand-detector/`
+- **📁 文件路径**: `/root/.codebuddy/skills/fake-international-brand-detector/`
 
 一个用于检测"假国际品牌"的智能 Agent 技能（增强版）。
 
@@ -49,13 +55,13 @@
 
 ```bash
 # 快速检查（约 30 秒）
-python /home/admin/.openclaw/workspace/skills/fake-international-brand-detector/scripts/detect_brand.py --brand "品牌名称" --mode quick
+python /root/.codebuddy/skills/fake-international-brand-detector/scripts/detect_brand.py --brand "品牌名称" --mode quick
 
 # 深度检查（约 5-10 分钟，更准确）
-python /home/admin/.openclaw/workspace/skills/fake-international-brand-detector/scripts/detect_brand.py --brand "品牌名称" --mode deep
+python /root/.codebuddy/skills/fake-international-brand-detector/scripts/detect_brand.py --brand "品牌名称" --mode deep
 
 # 输出 JSON 格式（便于 API 集成）
-python /home/admin/.openclaw/workspace/skills/fake-international-brand-detector/scripts/detect_brand.py --brand "NYO3" --output json
+python /root/.codebuddy/skills/fake-international-brand-detector/scripts/detect_brand.py --brand "NYO3" --output json
 ```
 
 ### API 调用示例

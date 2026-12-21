@@ -289,7 +289,7 @@ def main():
     print(f"🔍 品牌国际性验证报告")
     print(f"📝 品牌名称：{brand}")
     print(f"⚙️ 模式：{mode}")
-    print(f"{"="*70}")
+    print(f"{'='*70}")
     
     results = {
         "brand": brand,
@@ -346,7 +346,7 @@ def main():
     }
     
     # 输出结果
-    print(f"\n{"="*70}")
+    print(f"\n{'='*70}")
     for i, (item, score) in enumerate(["官网", "销售渠道", "销售记录", "媒体曝光"], 1):
         status = "✅" if scores[i-1] > 2.5 else "❌"
         print(f"{status} {item}: {scores[i-1]:.1f}分（权重：{weights[i-1]}")
